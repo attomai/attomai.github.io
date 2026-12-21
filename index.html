@@ -3,13 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>attomai</title>
+<title>attomai — software developer</title>
+<meta name="description" content="attomai — software developer building browser games and web apps.">
 <style>
-body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.6; }
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6;
+         max-width: 44rem; margin: 3rem auto; padding: 0 1rem; }
+  h1 { margin-bottom: 0.25rem; }
+  .tagline { margin-top: 0; opacity: 0.75; }
+  h2 { margin-top: 2.5rem; }
+  ul { padding-left: 1.25rem; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.95em; }
+  footer { margin-top: 3rem; opacity: 0.75; font-size: 0.9rem; }
 </style>
 </head>
 <body>
-<h1>attomai</h1>
-<p>Hello, world.</p>
+<header>
+  <h1>attomai</h1>
+  <p class="tagline">Software developer — browser games and web apps.</p>
+</header>
+
+<main>
+  <h2>What I'm building</h2>
+  <p><strong>Ascent</strong> — a web reimplementation of the Android game
+     <em>Game of Thrones: Ascent</em>. The original was decompiled and reverse
+     engineered, then rebuilt as a browser game with a real server backend:
+     noble progression, buildings, quests, sworn swords, adventures, daily
+     rewards, and a live-event rotation.</p>
+  <ul>
+    <li>Client: <code>React 18</code> + <code>Vite 5</code></li>
+    <li>Server: <code>Fastify 5</code> with <code>node:sqlite</code> (WAL) persistence</li>
+    <li>Game data harvested from the community wiki and vendored into the repo —
+        building stats, quest rules, adventure loot, and production recipes are
+        parsed from source pages, not hand-invented</li>
+    <li>Multiplayer groundwork: accounts and sessions, per-player owner scoping
+        of every save table, per-request transactions, and a read-only state poll</li>
+  </ul>
+
+  <h2>Stack</h2>
+  <p>TypeScript, Node.js, React, Vite, Fastify, SQLite, GitHub Pages — and
+     whatever the current project needs. I like projects where the data model
+     is the hard part.</p>
+
+  <h2>Contact</h2>
+  <ul>
+    <li>GitHub: <a href="https://github.com/attomai">github.com/attomai</a></li>
+    <li>Email: <a href="mailto:attomai@proton.me">attomai@proton.me</a></li>
+  </ul>
+</main>
+
+<footer>
+  <p>&copy; attomai — built with plain HTML, hosted on GitHub Pages.</p>
+</footer>
 </body>
 </html>
