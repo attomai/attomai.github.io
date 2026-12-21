@@ -25,19 +25,17 @@
 
 <main>
   <h2>What I'm building</h2>
-  <p><strong>Ascent</strong> — a web reimplementation of the Android game
-     <em>Game of Thrones: Ascent</em>. The original was decompiled and reverse
-     engineered, then rebuilt as a browser game with a real server backend:
-     noble progression, buildings, quests, sworn swords, adventures, daily
-     rewards, and a live-event rotation.</p>
+  <p>Browser games and web apps, built end-to-end: front-end, server,
+     persistence, and the game systems underneath — progression, quests,
+     buildings, and rewards. Much of this is local experimentation and
+     learning, not published work.</p>
   <ul>
     <li>Client: <code>React 18</code> + <code>Vite 5</code></li>
     <li>Server: <code>Fastify 5</code> with <code>node:sqlite</code> (WAL) persistence</li>
-    <li>Game data harvested from the community wiki and vendored into the repo —
-        building stats, quest rules, adventure loot, and production recipes are
-        parsed from source pages, not hand-invented</li>
-    <li>Multiplayer groundwork: accounts and sessions, per-player owner scoping
-        of every save table, per-request transactions, and a read-only state poll</li>
+    <li>Game-data pipelines that parse published source material into typed,
+        tested catalogs instead of hand-invented numbers</li>
+    <li>Multiplayer groundwork: accounts and sessions, per-player data
+        isolation, per-request transactions, and a read-only state poll</li>
   </ul>
 
   <h2>Stack</h2>
